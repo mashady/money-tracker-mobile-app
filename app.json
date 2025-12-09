@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "money tracker created by mashady",
+    "slug": "money-tracker-by-mashady",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "owner": "mashady",
+    "icon": "./assets/mtappicon.png",
+    "scheme": "moneytracker",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/mtappicon.png",
+        "backgroundImage": "./assets/mtappicon.png",
+        "monochromeImage": "./assets/mtappicon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mashady.moneytracker"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "72855b49-8d4a-4d92-bf51-863d8113a974"
+      }
+    }
+  }
+}
